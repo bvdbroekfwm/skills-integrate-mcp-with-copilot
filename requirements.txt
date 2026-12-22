@@ -1,2 +1,3 @@
 fastapi
 uvicorn
+pwdlib[argon2]>=0.4.2
